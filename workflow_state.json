@@ -1,0 +1,23 @@
+{
+  "workflow_name": "GitHub Repository Dashboard",
+  "workflow_type": "single_agent",
+  "agents": [
+    {
+      "agent_id": "698d9e399bedf36d52f8462f",
+      "agent_name": "GitHub Repository Agent",
+      "agent_type": "text",
+      "description": "Connects to GitHub, fetches all repository details including name, description, visibility, stars, forks, and language, then formats the data for dashboard display",
+      "tools": [
+        {
+          "tool_name": "github",
+          "tool_source": "composio",
+          "action_names": ["GITHUB_ACTIVITY_LIST_REPO_S_STARRED_BY_AUTHENTICATED_USER"]
+        }
+      ],
+      "response_schema_file": "response_schemas/github_repository_agent_response.json"
+    }
+  ],
+  "knowledge_bases": [],
+  "schedules": [],
+  "created_at": "2026-02-12T00:00:00Z"
+}

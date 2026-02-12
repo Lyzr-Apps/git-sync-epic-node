@@ -1,0 +1,46 @@
+{
+  "agent_name": "GitHub Repository Agent",
+  "agent_id": "698d9e399bedf36d52f8462f",
+  "description": "Connects to GitHub, fetches all repository details including name, description, visibility, stars, forks, and language, then formats the data for dashboard display",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "repositories": [
+        {
+          "name": "string",
+          "description": "string",
+          "visibility": "string",
+          "stars": "number",
+          "forks": "number",
+          "language": "string",
+          "updatedAt": "string"
+        }
+      ]
+    },
+    "metadata": {
+      "total_count": "number",
+      "fetch_timestamp": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "repositories": [
+        {
+          "name": "sample string",
+          "description": "sample",
+          "visibility": "sample string",
+          "stars": 0,
+          "forks": 0,
+          "language": "sample",
+          "updatedAt": "sample string"
+        }
+      ]
+    },
+    "metadata": {
+      "total_count": 0,
+      "fetch_timestamp": "sample string"
+    }
+  }
+}
